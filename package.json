@@ -1,0 +1,19 @@
+{
+  "name": "ai-blog-social-content-studio",
+  "version": "1.0.0",
+  "description": "AI Blog & Social Media Content Studio using Express.js with OpenAI or Gemini APIs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Palak Sharma",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

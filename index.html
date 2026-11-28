@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palak Sharma | AI Blog & Social Media Content Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-name">Palak Sharma</span>
+        <span class="brand-sub">AI Blog &amp; Social Media Content Studio</span>
+      </div>
+      <span class="mode-badge" id="modeBadge">Checking...</span>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-icon">✍️</div>
+      <h1>Create Content in Seconds</h1>
+      <p>Enter a topic, pick an audience and tone, then generate a blog outline, an email draft or a social media caption.</p>
+    </section>
+
+    <div class="workspace">
+
+      <!-- ================= INPUT PANEL ================= -->
+      <section class="card input-card">
+        <h2 class="card-title">Content Settings</h2>
+
+        <div class="message" id="formMessage" hidden></div>
+
+        <form id="contentForm" novalidate>
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <input class="input" type="text" id="topic" maxlength="200" placeholder="e.g. Benefits of learning a second language" />
+            <small class="hint">3 to 200 characters</small>
+          </div>
+
+          <div class="form-group">
+            <label for="audience">Target Audience</label>
+            <input class="input" type="text" id="audience" maxlength="120" placeholder="e.g. first-year college students" />
+            <small class="hint">3 to 120 characters</small>
+          </div>
+
+          <div class="form-group">
+            <span class="label">Content Format</span>
+            <div class="option-grid" id="formatGrid">
+              <!-- Filled in by script.js -->
+            </div>
+          </div>
+
+          <div class="form-group">
+            <span class="label">Tone</span>
+            <div class="option-grid" id="toneGrid">
+              <!-- Filled in by script.js -->
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="generateBtn">
+            <span class="btn-text">✨ Generate Content</span>
+            <span class="spinner" hidden></span>
+          </button>
+        </form>
+      </section>
+
+      <!-- ================= OUTPUT PANEL ================= -->
+      <section class="card output-card">
+        <div class="card-header">
+          <h2 class="card-title">Generated Content</h2>
+          <span class="content-badge" id="sampleBadge" hidden>SAMPLE CONTENT</span>
+        </div>
+
+        <div class="loading" id="loading" hidden>
+          <div class="loader"></div>
+          <p>Writing your content...</p>
+        </div>
+
+        <div class="empty" id="emptyState">
+          <div class="empty-icon">📝</div>
+          <p>Your generated content will appear here. You can edit it before copying.</p>
+        </div>
+
+        <div class="editor" id="editor" hidden>
+          <label for="outputTitle">Title</label>
+          <input class="input" type="text" id="outputTitle" />
+
+          <label for="outputBody">Body</label>
+          <textarea class="input textarea" id="outputBody" rows="12"></textarea>
+
+          <div class="action-row">
+            <button class="btn btn-primary" id="copyBtn">Copy</button>
+            <button class="btn btn-outline" id="clearBtn">Clear</button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>Developed by <span class="gold">Palak Sharma</span></p>
+      <p class="muted">AI Content Studio · Express.js · Gemini / OpenAI · fetch API</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toasts"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
